@@ -1,0 +1,6 @@
+{
+  "name": "SoundFi",
+  "description": "Sharia-compliant Spotify-style audio streaming with premium dark theme and Web3-inspired listener rewards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
